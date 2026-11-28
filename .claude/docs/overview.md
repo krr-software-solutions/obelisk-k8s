@@ -39,12 +39,12 @@ ip-allocator.
   ```yaml
   docker:
     push:
-      prefix: docker.private.homelab-1.krr-software-solutions.com/krrss   # → <prefix>/<name>:<version>
+      prefix: docker.private.krrss.com/krrss   # → <prefix>/<name>:<version>
       username: "${{obelisk:aws-ssm:/infra/homelab-1/nexus/push/username}}"   # optional, with password;
       password: "${{obelisk:aws-ssm:/infra/homelab-1/nexus/push/password}}"   #   else your docker login
     pull:                                       # optional: for `images pull-secret`
       auths:
-        - host: docker.krr-software-solutions.com
+        - host: docker.krrss.com
           username: "${{obelisk:aws-ssm:/infra/homelab-1/nexus/pull/username}}"
           password: "${{obelisk:aws-ssm:/infra/homelab-1/nexus/pull/password}}"
   ```
