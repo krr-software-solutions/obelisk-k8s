@@ -55,6 +55,6 @@ mean it.
 
 ## Repo
 
-- GitLab: `gitlab.krr-software-solutions.com/oss/obelisk-k8s` (project ID 24), default branch `main`.
+- GitLab: `gitlab.krrss.com/oss/obelisk-k8s` (project ID 24), default branch `main`.
 - GitHub (public mirror, releases): `github.com/krr-software-solutions/obelisk-k8s`.
 - Merge via MR; squash to a single clean commit before merging.
